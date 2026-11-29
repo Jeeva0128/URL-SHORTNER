@@ -117,18 +117,17 @@ resource "aws_lambda_function" "redirect_url" {
 
 # --- HTTP API Gateway v2 & Custom Domain Mapping ---
 resource "aws_apigatewayv2_api" "http" {
-  name          = "${var.project_name}-api"
+  name          = "url-shortener-api"
   protocol_type = "HTTP"
 
   cors_configuration {
     allow_origins = [
-      "https://url-shortner-ui-8m49-woad.vercel.app",
       "https://jeevanandan.me",
-      "*"
+      "https://url-shortner-ui-8m49-woad.vercel.app"
     ]
-    allow_methods = ["GET", "POST", "OPTIONS"]
+    allow_methods = ["POST", "OPTIONS"]
     allow_headers = ["content-type"]
-    max_age       = 300
+    max_age       = 3600
   }
 }
 
