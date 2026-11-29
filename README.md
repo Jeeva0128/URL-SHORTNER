@@ -30,6 +30,14 @@ flowchart LR
 
 The foundation and application layers use separate Terraform state keys in the same encrypted S3 bucket. The foundation is intended to outlive application deployments; the application layer can be changed independently.
 
+### Supplemental architecture diagrams
+
+These are high-level illustrations; the Terraform configuration in this repository is the source of truth. The diagrams include GitHub Actions CI/CD, Lambda VPC attachment, and Route 53-managed DNS, which are not provisioned here.
+
+![Serverless infrastructure overview](docs/images/serverless-infrastructure-overview.png)
+
+![Foundation and application Terraform stack topology](docs/images/terraform-stack-topology.png)
+
 ## API
 
 ### Create a short URL
