@@ -35,3 +35,27 @@ venv/
 # OS & editor files
 .DS_Store
 .env
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+crash.log
+crash.*.log
+*.tfvars
+!terraform.tfvars.example
+
+# Lambda build artifacts & Python cache
+app/terraform/.build/
+*.zip
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
