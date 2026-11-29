@@ -1,0 +1,37 @@
+# Local Terraform plugin & module cache
+**/.terraform/*
+
+# State files (never commit local state or backups)
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Crash logs & saved plan binaries
+crash.log
+crash.*.log
+*.tfplan
+*tfplan*
+
+# Variable & backend config files with local profiles / account IDs
+*.tfvars
+*.tfvars.json
+backend.hcl
+
+# Local override & CLI config files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Python Lambda build artifacts & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.zip
+
+# OS & editor files
+.DS_Store
+.env
